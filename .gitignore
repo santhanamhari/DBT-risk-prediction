@@ -1,0 +1,23 @@
+# checkpoints
+snapshot_distributed/
+
+# logs
+logs/
+
+# python cache
+__pycache__/
+*.pyc
+
+# model weights
+*.pt
+*.pth
+*.ckpt
+*.p
+
+# environments
+.venv/
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
